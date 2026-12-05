@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Reach of Federal Indian Law, 1774–1903</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: scholarly, exact, quiet — a working research plate that moves through time.
+   IDEA: a legal-historical atlas plate, re-inked year by year as states and territories form and cases travel to Washington.
+   PICTURE: one national map; historical state/territory boundaries change each year; cases and routes appear when decided.
+   COLOUR and TYPE: white ground; states slate, territories pale, unorganised land hatched; three case-group colours. Spectral + IBM Plex Sans.
+   LAYOUT: title, map with large year and transport bar, this-year panel, case index, gazetteer, notes. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121519);--ink:light-dark(#1d232b,#e6e4df);--mute:light-dark(#5b6570,#a2a9b1);--off:light-dark(#e3e8ec,#0d1013);--foreign:light-dark(#f5f4f0,#1a1e24);--state:light-dark(#cfd8e3,#34404e);--terr:light-dark(#eef2f6,#232a33);--unorg:light-dark(#fbfaf7,#1c2128);--bline:light-dark(#8e98a5,#6c7887);--water:light-dark(#86abd0,#55809f);--card:light-dark(#f7f7f5,#191d22);--line:light-dark(#c9c4b8,#3c4550);--T:light-dark(#c2410c,#ff8a4c);--L:light-dark(#a16207,#e3b341);--gold:light-dark(#b8860b,#f0c75e);--F:light-dark(#6d28d9,#b18cff);--C:light-dark(#0f766e,#3fd0c0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(20px,3vw,44px) max(4vw,16px)}.wrap{max-width:1320px;margin:0 auto}
+button,select{font:500 14px "IBM Plex Sans",sans-serif;min-height:40px;padding:0 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.band{padding-bottom:8px}
+header h1{font-size:clamp(30px,4.2vw,44px)}
+header p{max-width:80ch;margin:10px 0 0;color:var(--mute)}
+</style>
+<header class="band"><div class="wrap">
+  <h1>The Reach of Federal Indian Law, 1774–1903</h1>
+  <p>From the First Continental Congress to <i>Lone Wolf</i>: as the United States grew, states (each with a federal district court) and organised territories (with territorial courts that heard federal cases) replaced land with no federal court of its own. Press play to watch the boundaries change year by year, through the Northwest Territory, ratification and the Civil War. Nineteen federal Indian law cases appear where they began and travel to the Supreme Court when decided.</p>
+</div></header>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl .sep{width:1px;height:28px;background:var(--line);margin:0 4px}
+.chip{display:inline-flex;align-items:center;gap:8px}.chip i{width:12px;height:12px;display:inline-block;border-radius:2px}
+.stage{display:block}
+.figure{display:block;border:1px solid var(--line);background:var(--bg)}
+.figure .plate{border:0}
+@media(max-width:1000px){.figure{grid-template-columns:minmax(0,1fr)}.figure .plate{border-right:0;border-bottom:1px solid var(--line)}}
+.era{position:absolute;left:16px;bottom:8px;max-width:min(60%,520px);font:500 13.5px/1.35 'IBM Plex Sans',sans-serif;color:var(--ink);pointer-events:none;text-wrap:balance}
+.era b{display:block;font:600 clamp(36px,6vw,64px)/1 Spectral,Georgia,serif;opacity:.75;font-variant-numeric:tabular-nums;margin-bottom:4px}
+.ckey{position:absolute;right:10px;bottom:10px;width:min(62%,620px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px 10px;padding:7px 10px;background:color-mix(in srgb,var(--bg) 86%,transparent);border:1px solid var(--line);font:500 11.5px/1.25 'IBM Plex Sans',sans-serif}
+.ckey .h{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:11px;color:var(--mute);margin-bottom:2px}
+.ckey .h button,.keyon{min-height:26px;padding:0 8px;font-size:11.5px}
+.keyon{position:absolute;right:10px;bottom:10px;display:none;background:var(--bg)}
+.plate.nokey .ckey{display:none}.plate.nokey .keyon{display:block}
+.ckey span{display:flex;gap:5px;align-items:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.ckey span i{font-style:italic;overflow:hidden;text-overflow:ellipsis}
+.ckey span em{font-style:normal;flex:none;width:14px;height:14px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:9px}
+.ckey span.f{opacity:.32}.ckey span.cur{font-weight:700}
+.ckey span u{text-decoration:none;color:var(--mute);flex:none;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.ckey{display:none}}
+.dist{position:absolute;left:10px;top:10px;width:230px;padding:8px 10px 7px;background:color-mix(in srgb,var(--bg) 88%,transparent);border:1px solid var(--line);font-size:12px;line-height:1.3;pointer-events:none}
+.dist .t{font-weight:600;font-size:12px;margin-bottom:5px}
+.dist .bar{margin:0 0 5px}
+.dist .barkey{font-size:12px}
+.dist .nt{color:var(--mute);font-size:11px;margin-top:3px}
+@media(max-width:560px){.dist{width:180px;padding:6px 8px}.dist .nt{display:none}}
+.rbadge{font:700 10px 'IBM Plex Sans',sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.plate{position:relative;background:var(--off);border:1px solid var(--line);overflow:hidden;touch-action:none}
+.plate svg{display:block;width:100%;height:auto;cursor:grab}.plate svg.drag{cursor:grabbing}
+.yr{display:none;position:absolute;left:14px;bottom:10px;font:600 clamp(36px,6vw,68px)/1 Spectral,Georgia,serif;color:var(--ink);opacity:.7;pointer-events:none;font-variant-numeric:tabular-nums}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:15px;background:var(--off)}
+.land{fill:var(--foreign);stroke:none}
+.hv{stroke:var(--bline);stroke-width:.7;vector-effect:non-scaling-stroke;display:none}
+.hv.s{fill:var(--state)}.hv.dc{fill:var(--state)}.hv.t{fill:var(--terr);stroke-dasharray:4 2}.hv.u{fill:url(#hatch)}.hv.o{fill:url(#hatch2);stroke-dasharray:2 3}
+.hv.new{animation:flash 1.2s ease-out}
+.hv.col{fill:var(--state);opacity:.55;stroke-dasharray:3 2}
+.hv.nwt{stroke:var(--gold);stroke-width:2.2;stroke-dasharray:none}
+.hv.unrat{fill:url(#unrat)}
+.hv.csa{fill:url(#csa)}
+.hv.recon{fill:url(#recon)}
+@keyframes flash{0%{fill:#ffd36a}100%{}}
+.r1,.r2,.r3{fill:none;stroke:var(--water);stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.r1{stroke-width:1.5}.r2{stroke-width:.9}.r3{stroke-width:.5;opacity:.75}
+.tl{font-family:"IBM Plex Sans",sans-serif;font-weight:500;fill:var(--mute);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--off)}
+.tl.it{font-style:italic;fill:var(--ink)}
+.route{fill:none;stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-dasharray:7 5;cursor:pointer}
+.route.orig{stroke-dasharray:1.5 5;stroke-linecap:round;stroke-width:2.8}
+.route.hit{stroke:transparent;stroke-width:14;stroke-dasharray:none}
+.route.new{animation:rin 1.4s ease-out}@keyframes rin{0%{opacity:0;stroke-width:6}100%{opacity:1}}
+.dim{opacity:.12}
+.num{font:600 10.5px "IBM Plex Sans",sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none;fill:#fff}.num.h{fill:var(--ink)}
+.lbl{font:600 12.5px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--off);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.mk{cursor:pointer}.mk:hover .ring,.mk:focus .ring{stroke:var(--ink);stroke-width:2}.mk:focus{outline:none}.ring{fill:transparent;stroke:transparent}
+.mk.new .ring{animation:pulse 1.6s ease-out}@keyframes pulse{0%{stroke:var(--ink);stroke-width:8;r:30}100%{stroke-width:0}}
+.tip{position:absolute;z-index:5;width:min(360px,88%);background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 24px rgb(0 0 0/.2);padding:12px 14px;font-size:14px;line-height:1.45;display:none}
+.tip b{display:block;font:600 16px/1.2 Spectral,serif;margin:0 26px 4px 0}.tip .meta{color:var(--mute);font-size:13px;margin-top:6px}
+.tip .x{position:absolute;right:2px;top:2px;border:0;background:none;color:var(--mute);font-size:20px;min-height:36px;width:36px;padding:0}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}.zoom button{width:40px;padding:0;font-size:20px;background:var(--bg)}
+.transport{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.transport .play{min-width:96px;font-weight:600;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.track{position:relative;flex:1 1 360px;padding-top:30px}
+.track input{width:100%;height:28px;accent-color:var(--ink);margin:0}
+.ticks{position:absolute;left:8px;right:8px;top:14px;height:14px;z-index:1}
+.bands{position:absolute;left:8px;right:8px;top:16px;height:10px}
+.bands span{position:absolute;top:0;height:10px;opacity:.28;border-radius:2px}
+.bands b{position:absolute;top:-15px;font:500 11px 'IBM Plex Sans',sans-serif;color:var(--mute);white-space:nowrap;transform:translateX(-50%)}
+.ticks button{position:absolute;transform:translateX(-50%);width:10px;height:14px;min-height:0;padding:0;border:0;border-radius:2px}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);padding:0 4px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13px;color:var(--mute)}
+.key span{display:inline-flex;align-items:center;gap:7px}.key svg{width:18px;height:18px;flex:none}
+.fn{font-size:13px;color:var(--mute);margin:8px 0 0;max-width:110ch}
+aside.now{position:relative;background:var(--card);min-height:420px}
+.now .in{position:absolute;inset:0;display:flex;flex-direction:column;padding:14px 16px 0}
+@media(max-width:1000px){aside.now{min-height:460px}}
+.now h3{font-size:20px;line-height:1.15}
+.now .eraT{font-size:13.5px;color:var(--mute);margin:3px 0 0}
+.chron{list-style:none;margin:10px -16px 0;padding:0 16px 12px;overflow:auto;flex:1;font-size:13.5px;line-height:1.3;border-top:1px solid var(--line)}
+.chron li{display:grid;grid-template-columns:2.6em 20px minmax(0,1fr);gap:0 6px;align-items:start;padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent)}
+.chron li .y{font-variant-numeric:tabular-nums;color:var(--mute);font-size:12.5px;padding-top:1px}
+.chron li .b{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font:700 10px 'IBM Plex Sans',sans-serif;color:#fff}
+.chron li .b.e{width:8px;height:8px;margin:5px 5px 0;border-radius:1px;transform:rotate(45deg)}
+.chron li small{display:block;color:var(--mute);font-size:12px}
+.chron li.c{cursor:pointer}.chron li.cur{background:var(--bg);box-shadow:-16px 0 0 var(--bg),16px 0 0 var(--bg)}
+.chron li.cur .y{color:var(--ink);font-weight:600}
+.bar{display:flex;height:12px;margin:10px 0 5px;background:var(--off)}
+.bar i{display:block;height:100%;transition:width .3s}
+.barkey{display:grid;grid-template-columns:auto 1fr auto;gap:1px 8px;font-size:12.5px}
+.barkey b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.barkey i{width:12px;height:12px;display:inline-block;margin-top:4px;border:1px solid var(--bline)}
+.evs{list-style:none;margin:14px 0 0;padding:0;font-size:14px;max-height:360px;overflow:auto}
+.evs li{padding:7px 0 7px 12px;border-top:1px solid var(--line);border-left:3px solid var(--line)}
+.evs li.cur{background:var(--bg)}
+.evs li span{display:block;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+</style>
+<section class="band" style="padding-top:6px"><div class="wrap">
+  <div class="ctl" id="ctl">
+    <button data-view="all" aria-pressed="true">Whole country</button>
+    <button data-view="east">Georgia &amp; Illinois</button>
+    <button data-view="it">Indian Territory &amp; Plains</button>
+    <button data-view="west">Far West</button>
+    <span class="sep"></span>
+    <button class="chip" data-cat="T" aria-pressed="true"><i style="background:var(--T)"></i>Marshall trilogy</button>
+    <button class="chip" data-cat="L" aria-pressed="true"><i style="background:var(--L)"></i>Land title &amp; property</button>
+    <button class="chip" data-cat="F" aria-pressed="true"><i style="background:var(--F)"></i>Federal authority, jurisdiction &amp; sovereignty</button>
+    <button class="chip" data-cat="C" aria-pressed="true"><i style="background:var(--C)"></i>Citizenship &amp; treaty rights</button>
+  </div>
+  <div class="stage">
+    <div>
+      <div class="figure">
+      <div class="plate" id="plate">
+        <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+        <div class="yr" id="yr">1774</div>
+        <div class="era" id="era"></div>
+        <div class="dist" id="dist" aria-live="polite"><div class="t" id="distT"></div><div class="bar" id="bar"><i style="background:var(--state)"></i><i style="background:var(--terr)"></i><i style="background:var(--bline);opacity:.45"></i></div><div class="barkey" id="barkey"></div><div class="nt" id="barnote"></div></div>
+        <div class="ckey" id="ckey" aria-label="Case key"></div><button class="keyon" id="keyon">Show case key</button>
+        <div class="loading" id="loading">Loading historical boundaries…</div>
+      </div>
+      </div>
+      <div class="transport">
+        <button class="play" id="play" aria-label="Play">▶ Play</button>
+        <button id="back" aria-label="Previous year">‹</button><button id="fwd" aria-label="Next year">›</button>
+        <div class="track"><div class="bands" id="bands"></div><div class="ticks" id="ticks"></div><input type="range" id="slider" min="1774" max="1903" step="1" value="1774" aria-label="Year"><div class="scale"><span>1774</span><span>1800</span><span>1825</span><span>1850</span><span>1875</span><span>1903</span></div></div>
+        <select id="speed" aria-label="Speed"><option value="900">Slow</option><option value="450" selected>Normal</option><option value="180">Fast</option></select>
+      </div>
+      <div class="key">
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="var(--state)" stroke="var(--bline)"/></svg>State: federal district court</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="var(--terr)" stroke="var(--bline)" stroke-dasharray="3 2"/></svg>Organised territory: territorial courts</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="url(#hatchK)" stroke="var(--bline)"/></svg>Unorganised U.S. land</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="var(--foreign)" stroke="var(--line)"/></svg>Not U.S. (modern outline)</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="var(--terr)" stroke="var(--gold)" stroke-width="2.2"/></svg>Northwest Territory</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="url(#unratK)" stroke="var(--bline)"/></svg>Not yet ratified (1788–90)</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="url(#csaK)" stroke="var(--bline)"/></svg>Seceded: U.S. courts not sitting (1861–65)</span>
+        <span><svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" fill="url(#reconK)" stroke="var(--bline)"/></svg>Awaiting readmission (1865–70)</span>
+        <span><svg viewBox="0 0 18 18"><path d="M9 2 L16 9 L9 16 L2 9Z" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.2"/></svg>Seat of government or context</span>
+        <span><svg viewBox="0 0 18 18"><path d="M9 1.5l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 6.8l5-.7z" fill="var(--ink)"/></svg>Supreme Court</span>
+        <span><svg viewBox="0 0 18 18"><rect x="3" y="3" width="12" height="12" fill="var(--mute)"/></svg>First tribunal</span>
+        <span><svg viewBox="0 0 18 18"><rect x="3.5" y="3.5" width="11" height="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/></svg>Federal court seat for Indian Territory</span>
+        <span><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="6" fill="var(--mute)"/></svg>Event</span>
+        <span><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="5.5" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="3 2"/></svg>Approximate</span>
+      </div>
+      <svg width="0" height="0" style="position:absolute"><defs><pattern id="hatchK" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--unorg)"/><line x1="0" y1="0" x2="0" y2="5" stroke="var(--bline)" stroke-width="1.2"/></pattern><pattern id="unratK" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--state)"/><line x1="0" y1="0" x2="0" y2="5" stroke="var(--gold)" stroke-width="2"/></pattern><pattern id="csaK" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="5" height="5" fill="var(--state)"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9b2c2c" stroke-width="2"/></pattern><pattern id="reconK" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="var(--state)"/><circle cx="2.5" cy="2.5" r="1" fill="#9b2c2c"/></pattern></defs></svg>
+    </div>
+  </div>
+  <p class="fn">Boundaries: Atlas of Historical County Boundaries (Newberry Library), via USAboundariesData; rivers: Natural Earth; Albers projection. States are drawn as the Atlas draws them, so Cherokee lands inside Georgia before removal appear as part of Georgia. Indian Territory is labelled with the federal court that reached it in each period. The boundary data begin with the Treaty of Paris (3 September 1783); for 1774–82 the thirteen states are shown within their 1783 lines.</p>
+</div></section>
+
+<style>
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:14px}
+@media(max-width:1180px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.groups{grid-template-columns:minmax(0,1fr)}}
+.grp h3{font-size:21px;padding-bottom:8px;border-bottom:3px solid currentColor;margin-bottom:6px}
+.case{padding:12px 4px 12px 12px;border-bottom:1px solid var(--line);cursor:pointer;border-left:3px solid transparent}
+.case:hover,.case.on{background:var(--card);border-left-color:currentColor}
+.case h4{margin:0;font:600 17px/1.25 Spectral,serif;color:var(--ink)}
+.case .cite{font-size:13px;color:var(--mute)}.case p{margin:5px 0 0;font-size:14.5px;color:var(--ink)}
+.case .via{font-size:13.5px;color:var(--mute);margin-top:5px}.case .via b{font-weight:600;color:var(--ink)}
+</style>
+<section class="band" style="padding-top:4px"><div class="wrap">
+  <h2 style="font-size:30px">Cases</h2>
+  <p class="fn" style="margin-top:4px">Select a case to jump to the year it was decided and highlight its places; select it again to clear.</p>
+  <div class="groups" id="groups"></div>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:13px;color:var(--mute)}td.n{font-weight:600;width:2.5em}td.xy{white-space:nowrap;font-variant-numeric:tabular-nums}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--card)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+.notes{columns:2 380px;column-gap:40px;font-size:14px;color:var(--mute)}.notes p{margin:0 0 12px;break-inside:avoid}.notes b{color:var(--ink)}
+</style>
+<section class="band" style="padding-top:4px"><div class="wrap">
+  <h2 style="font-size:30px;margin-bottom:12px">Notes on the evidence</h2>
+  <div class="notes">
+    <p><b>What the shading stands for.</b> Statehood stands in for a federal district court, which Congress usually created at or near admission. Territorial courts were federal creations that heard both territorial and federal business. Unorganised land had no court of its own; where Congress attached it to a neighbouring court (most importantly Indian Territory), the label says which.</p>
+    <p><b>Before 1789.</b> The boundary data begin with the Treaty of Paris (3 September 1783), so 1774–82 show the thirteen states inside their 1783 lines. The Northwest Territory is outlined in gold from the Ordinance of 13 July 1787 until Ohio’s statehood in 1803; its government sat at Marietta from 1788. During ratification, states that had not yet ratified on 1 July of each year are hatched: New York, North Carolina and Rhode Island in 1788; North Carolina and Rhode Island in 1789.</p>
+    <p><b>The Supreme Court’s seats.</b> The Court first met in New York in February 1790, sat in Philadelphia from 1791 to 1800, and in the Capitol in Washington from 1801. The star moves with it. Every case on the map was decided in Washington.</p>
+    <p><b>The Civil War.</b> From 1861 to 1864 the eleven seceded states are hatched: U.S. courts did not sit there. From 1865 they are dotted until readmitted to Congress (Tennessee 1866; Arkansas, Florida, North Carolina, South Carolina, Louisiana and Alabama 1868; Virginia, Mississippi, Texas and Georgia 1870). The timeline also notes the Confederacy’s 1861 treaties with the Five Tribes and the 1866 Reconstruction treaties that followed.</p>
+    <p><b>Indian Territory’s courts.</b> Sources differ on when the Arkansas federal court first reached Indian country: the Oklahoma Historical Society gives 1837, the National Archives 1844. The Western District of Arkansas (1851; at Fort Smith from 1871) held it alone until 1883. A U.S. court opened at Muskogee in 1889; the Courts Act of 1895 ended Fort Smith’s jurisdiction on 1 September 1896.</p>
+    <p><b>Dates on the timeline.</b> Places appear in the year of the event or proceeding; routes appear in the year of decision. Several cases are cited by term but were decided the following calendar year: <i>Holliday</i> (December Term 1865, decided March 1866), <i>The Kansas Indians</i> and <i>The New York Indians</i> (December Term 1866, decided May 1867), <i>Cook</i> (October Term 1873, decided May 1874) and <i>McBratney</i> (October Term 1881, decided March 1882). <i>Lone Wolf</i> (January 1903) is the endpoint. <i>Tee-Hit-Ton</i> (1955) is outside the period and is left off.</p>
+    <p><b>Unlocated or approximate places.</b> The Fletcher tract is marked where its description begins, on the Mississippi at 32°40′ N. The Forbes Purchase and the Seneca reservations are marked at a general point. The McBratney killing is placed only “within the Ute Reservation”; the Rogers killing only within the Cherokee Nation. The district of the Indian Territory court that heard <i>Stephens</i> is not identified; Muskogee stands for the court. The Court of Claims and the D.C. courts appear only when zoomed in on Washington.</p>
+    <p><b>Sources.</b> U.S. Reports; Federal Cases; Federal Judicial Center; National Archives finding aids (RG 21); Encyclopedia of Oklahoma History and Culture; Cherokee Phoenix; Simon (2023) on <i>Johnson</i>. Boundaries © Newberry Library, CC BY-NC-SA.</p>
+  </div>
+</div></section>
+
+<script>
+{
+const Y0=1774,Y1=1903;
+const CAT={T:"Marshall trilogy",L:"Land title & property",F:"Federal authority, jurisdiction & sovereignty",C:"Citizenship & treaty rights"};
+const CASES=[
+ {id:"fletcher",cat:"L",y:1810,name:"Fletcher v. Peck",cite:"10 U.S. (6 Cranch) 87 (1810)",from:"boston",type:"err",via:"Writ of error to the U.S. Circuit Court for the District of Massachusetts at Boston, in a covenant action begun in 1803.",hold:"Georgia’s 1796 repeal of the Yazoo grant could not undo titles already sold, under the Contract Clause; the opinion treated Georgia’s fee as compatible with an unextinguished Indian title."},
+ {id:"johnson",cat:"T",y:1823,name:"Johnson v. M’Intosh",cite:"21 U.S. (8 Wheat.) 543 (1823)",from:"vandalia",type:"err",via:"Writ of error to the U.S. District Court for Illinois at Vandalia (no circuit assignment until 1837).",hold:"Under the doctrine of discovery, tribes held a right of occupancy rather than the fee and could convey land only to the United States, not to private buyers."},
+ {id:"cherokee",cat:"T",y:1831,name:"Cherokee Nation v. Georgia",cite:"30 U.S. (5 Pet.) 1 (1831)",from:"newechota",type:"orig",via:"Original bill in the Supreme Court, filed days after Georgia hanged George Tassel (Hall County, Dec. 1830).",hold:"Tribes are “domestic dependent nations”, not foreign states, so the Court lacked original jurisdiction over the Cherokee suit against Georgia."},
+ {id:"worcester",cat:"T",y:1832,name:"Worcester v. Georgia",cite:"31 U.S. (6 Pet.) 515 (1832)",from:"lawrenceville",type:"err",via:"Writ of error to the Gwinnett County Superior Court (state court) under §25 of the Judiciary Act.",hold:"Georgia law had no force within Cherokee territory; authority over Indian affairs rests with the federal government, not the states."},
+ {id:"mitchel",cat:"L",y:1835,name:"Mitchel v. United States",cite:"34 U.S. (9 Pet.) 711 (1835)",from:"tallahassee",type:"err",via:"Appeal from the Superior Court of Middle Florida (territorial court) under the Florida land-claims acts.",hold:"Confirmed title to Florida land bought from Creek and Seminole sellers and ratified by Spain, recognising long Indian occupancy and grants confirmed by earlier sovereigns."},
+ {id:"rogers",cat:"F",y:1846,name:"United States v. Rogers",cite:"45 U.S. (4 How.) 567 (1846)",from:"littlerock",type:"err",via:"Certificate of division from the U.S. Circuit Court for the District of Arkansas at Little Rock.",hold:"Federal criminal law reached a white man living in the Cherokee Nation, whose adoption did not make him an “Indian”; broad congressional power over Indian affairs affirmed."},
+ {id:"holliday",cat:"F",y:1866,name:"United States v. Holliday",cite:"70 U.S. (3 Wall.) 407 (1866)",from:"detroit",type:"err",via:"Certificate of division from the U.S. Circuit Court for the Eastern District of Michigan (indictment begun in the District Court).",hold:"Upheld federal power under the Commerce Clause to punish liquor sales to a tribal member under an agent’s charge, even off reservation and within a state."},
+ {id:"kansas",cat:"F",y:1867,name:"The Kansas Indians",cite:"72 U.S. (5 Wall.) 737 (1867)",from:"topeka",type:"err",via:"Writ of error to the Supreme Court of Kansas, which had affirmed county-court decrees for Johnson and Miami counties.",hold:"Kansas could not tax Shawnee, Wea and Miami lands held under treaty while the tribes kept federal recognition and treaty protection."},
+ {id:"nyindians",cat:"F",y:1867,name:"The New York Indians",cite:"72 U.S. (5 Wall.) 761 (1867)",from:"albany",type:"err",via:"Writ of error to the New York Court of Appeals at Albany.",hold:"New York could not tax Seneca reservation lands protected by federal treaty while the Seneca remained in possession."},
+ {id:"cook",cat:"L",y:1874,name:"United States v. Cook",cite:"86 U.S. (19 Wall.) 591 (1874)",from:"milwaukee",type:"err",via:"Certificate of division from the U.S. Circuit Court for the Eastern District of Wisconsin.",hold:"Timber cut from the Oneida reservation for sale alone could be recovered by the United States: occupancy did not include stripping the land."},
+ {id:"mcbratney",cat:"F",y:1882,name:"United States v. McBratney",cite:"104 U.S. 621 (1882)",from:"denver",type:"err",via:"Certificate of division (Justice Miller and Judge Hallett) from the U.S. Circuit Court for the District of Colorado.",hold:"Federal courts lacked jurisdiction over a non-Indian’s murder of a non-Indian on a reservation in a state admitted on an equal footing."},
+ {id:"crowdog",cat:"F",y:1883,name:"Ex parte Crow Dog",cite:"109 U.S. 556 (1883)",from:"deadwood",type:"orig",via:"Petition for habeas corpus filed in the Supreme Court after conviction in the First Judicial District Court of Dakota Territory at Deadwood.",hold:"Without express legislation, federal courts could not try a Lakota man for killing another on the reservation; Congress answered with the Major Crimes Act (1885)."},
+ {id:"elk",cat:"C",y:1884,name:"Elk v. Wilkins",cite:"112 U.S. 94 (1884)",from:"omaha",type:"err",via:"Writ of error to the U.S. Circuit Court for the District of Nebraska at Omaha.",hold:"A Native man born a tribal member did not become a citizen under the Fourteenth Amendment by leaving the tribe and living among non-Natives."},
+ {id:"kagama",cat:"F",y:1886,name:"United States v. Kagama",cite:"118 U.S. 375 (1886)",from:"sf",type:"err",via:"Certificate of division from the U.S. Circuit Court for the District of California at San Francisco.",hold:"Upheld the Major Crimes Act, grounding federal power over tribes in dependency and protection rather than the Indian Commerce Clause alone."},
+ {id:"choctaw",cat:"C",y:1886,name:"Choctaw Nation v. United States",cite:"119 U.S. 1 (1886)",from:"tuskahoma",type:"orig",via:"Cross-appeals from the Court of Claims in Washington, under an 1881 act letting it hear Choctaw treaty claims. The dotted line marks the claim’s move from the Choctaw Nation to Washington.",hold:"Construed the treaties as the Choctaw would have understood them, applying the canons of treaty construction to the Nation’s claims."},
+ {id:"talton",cat:"F",y:1896,name:"Talton v. Mayes",cite:"163 U.S. 376 (1896)",from:"ftsmith",type:"err",via:"Appeal from the federal court for the Western District of Arkansas at Fort Smith, which refused habeas corpus.",hold:"The Fifth Amendment’s grand jury clause did not bind the Cherokee Nation prosecuting a citizen, because tribal powers predate the Constitution."},
+ {id:"racehorse",cat:"C",y:1896,name:"Ward v. Race Horse",cite:"163 U.S. 504 (1896)",from:"cheyenne",type:"err",via:"Appeal by the Uinta County sheriff from the U.S. Circuit Court for the District of Wyoming at Cheyenne, which had granted habeas corpus.",hold:"The 1868 treaty hunting right was temporary and ended with Wyoming’s admission on an equal footing (overruled in Herrera v. Wyoming, 2019)."},
+ {id:"stephens",cat:"C",y:1899,name:"Stephens v. Cherokee Nation",cite:"174 U.S. 445 (1899)",from:"muskogee",type:"err",via:"Appeals from the U.S. court in the Indian Territory, reviewing Dawes Commission citizenship decisions (consolidated with Choctaw, Creek and Chickasaw appeals).",hold:"Upheld Congress’s power to have the Dawes Commission decide tribal citizenship rolls, with review in the federal court, altering tribal governance in Indian Territory."},
+ {id:"lonewolf",cat:"C",y:1903,name:"Lone Wolf v. Hitchcock",cite:"187 U.S. 553 (1903)",from:"ftsill",type:"orig",via:"Bill in equity in the Supreme Court of the District of Columbia (June 1901), then the Court of Appeals of D.C. The dotted line marks the dispute’s move from Kiowa-Comanche-Apache lands to Washington.",hold:"Congress may abrogate treaty terms unilaterally; its plenary power over tribal property is a political question beyond judicial review."}
+];
+/* id, name, place, lat, lon, kind, cases, from-year, role, precision, until */
+const S=[
+ ["scotus","Supreme Court of the United States","U.S. Capitol, Washington, D.C.",38.8899,-77.0091,"scotus","*",1801,"Every case on the map was argued and decided here: Old Supreme Court Chamber to 1860, Old Senate Chamber from 1860.","Building"],
+ ["scotusny","Supreme Court (first sitting)","Royal Exchange, New York",40.7046,-74.0112,"scotus","",1790,"The Court first met in New York on 1 February 1790.","Building",1790],
+ ["scotusph","Supreme Court in Philadelphia","Old City Hall, Philadelphia",39.9486,-75.1497,"scotus","",1791,"The Court sat in Philadelphia from 1791 to 1800.","Building",1800],
+ ["philadelphia","Philadelphia","Carpenters’ Hall and the State House (Independence Hall)",39.9488,-75.1478,"ctx","",1774,"First Continental Congress at Carpenters’ Hall, 5 Sept. 1774; Second Continental Congress from 1775 and the Constitutional Convention of 1787 at the State House.","Building"],
+ ["newyork","Federal Hall","New York",40.7074,-74.0104,"ctx","",1789,"First Congress under the Constitution and Washington’s inauguration, 1789.","Building",1790],
+ ["marietta","Marietta","Northwest Territory (now Ohio)",39.4154,-81.4548,"ctx","",1788,"Seat of the Northwest Territory’s government from 1788 and of its first court session.","Town",1803],
+ ["boston","U.S. Circuit Court, District of Massachusetts","Boston, Massachusetts",42.3601,-71.0589,"court","fletcher",1803,"Fletcher’s covenant action against Peck, begun by writ of 18 May 1803 for the June term.","Town"],
+ ["yazoo","Fletcher’s Yazoo tract","Georgia western lands (now Mississippi)",32.667,-91.07,"approx","fletcher",1795,"Peck sold Fletcher 15,000 acres in a tract described as beginning on the Mississippi at latitude 32°40′ N; Georgia sold the Yazoo lands in 1795.","Approximate: start of the tract description"],
+ ["louisvillega","Louisville, Georgia","Then the state capital",33.0015,-82.4112,"event","fletcher",1796,"The legislature’s 1796 act rescinding the Yazoo sale was passed at Louisville, then Georgia’s capital.","Town"],
+ ["vandalia","U.S. District Court, District of Illinois","Vandalia, Illinois",38.9606,-89.0939,"court","johnson",1820,"Ejectment on a case stated; judgment for M’Intosh (Judge Nathaniel Pope). The court sat at Vandalia from 1820.","Town"],
+ ["kaskaskia","Kaskaskia","Randolph Co., Illinois",37.955,-89.917,"approx","johnson",1774,"1773 Illinois Company purchase from Illinois Confederacy chiefs (shown from the start of the timeline).","Approximate: colonial town lost to the Mississippi, 1881"],
+ ["vincennes","Post Vincennes","Knox Co., Indiana",38.679,-87.5345,"event","johnson",1775,"October 1775 Wabash Company purchase from the Piankeshaw.","Town centre"],
+ ["mtcarmel","M’Intosh’s holdings near Mount Carmel","Wabash Co., Illinois",38.4109,-87.7614,"approx","johnson",1815,"M’Intosh lived on his land on the Illinois bank of the Wabash, c. 1815–20.","Approximate"],
+ ["carbondale","M’Intosh tracts, Carbondale Township","Jackson Co., Illinois",37.7273,-89.2168,"approx","johnson",1815,"1815 entries that Simon (2023) argues overlapped the 1773 Illinois Company grant.","Township"],
+ ["newechota","New Echota","Cherokee Nation (now Gordon Co., Georgia)",34.5431,-84.9094,"event","cherokee,worcester",1825,"Cherokee capital from 1825; Worcester’s mission and arrest by the Georgia Guard, 1831.","Site"],
+ ["talkingrock","Talking Rock","Cherokee Nation (now Pickens Co., Georgia)",34.5079,-84.5085,"approx","cherokee",1830,"George Tassel’s killing of another Cherokee man, 1830.","Approximate"],
+ ["gainesville","Hall County Superior Court","Gainesville, Georgia",34.2979,-83.8241,"court","cherokee",1830,"Tassel tried 22 Nov. 1830 (Judge Augustin S. Clayton); hanged 24 Dec. 1830.","Courthouse square"],
+ ["lawrenceville","Gwinnett County Superior Court","Lawrenceville, Georgia",33.9562,-83.988,"court","worcester",1831,"Worcester, Butler and others convicted at the September term, 15 Sept. 1831.","Courthouse square"],
+ ["milledgeville","Milledgeville: capital and penitentiary","Baldwin Co., Georgia",33.079,-83.23,"event","cherokee,worcester",1830,"1830 convention of judges upheld state jurisdiction over Tassel; Worcester and Butler imprisoned Sept. 1831 – Jan. 1833.","Town centre"],
+ ["forbes","Forbes Purchase","Between the Apalachicola and Wakulla rivers, Florida",29.95,-84.75,"approx","mitchel",1804,"Lands bought from Creek and Seminole sellers by John Forbes & Co. and confirmed by Spanish authorities; later held by Colin Mitchel and partners.","Approximate: general area"],
+ ["tallahassee","Superior Court of Middle Florida","Tallahassee, Florida Territory",30.4383,-84.2807,"court","mitchel",1830,"The claim was heard under the acts for settling Florida land claims and decided by the territorial judge; appeal to the Supreme Court.","Town"],
+ ["ftgibson","Fort Gibson","Cherokee Nation, Indian Territory (now Oklahoma)",35.7987,-95.2508,"event","rogers",1845,"Cherokee sheriff Alexander Foreman captured Rogers (2 Apr. 1845) and handed him to the garrison. The killing of Jacob Nicholson (1 Sept. 1844) is not located more closely than the Cherokee Nation.","Site (fort)"],
+ ["littlerock","U.S. Circuit Court, District of Arkansas","Little Rock, Arkansas",34.7465,-92.2896,"court","rogers",1845,"Rogers indicted at the April 1845 term; the judges divided on his plea of Cherokee citizenship. Little Rock was then the federal court for Indian country west of Arkansas.","Town"],
+ ["isabella","Saginaw Chippewa lands, Isabella County","Michigan",43.5978,-84.7675,"approx","holliday",1855,"Lands selected under the treaty of 1855, where Otibsko lived and received treaty annuities.","Approximate: county"],
+ ["gratiot","Gratiot County","Michigan",43.2917,-84.6075,"event","holliday",1864,"Holliday sold liquor to Otibsko, a Chippewa under an Indian agent’s charge, in Gratiot County, off any reservation.","Approximate: county seat"],
+ ["detroit","U.S. Circuit Court, Eastern District of Michigan","Detroit, Michigan",42.3314,-83.0458,"court","holliday",1864,"Indictment found in the District Court and removed to the Circuit Court, whose judges divided.","Town"],
+ ["olathe","Johnson County (Shawnee lands)","Olathe, Kansas",38.8814,-94.8191,"court","kansas",1864,"County court suit by Blue Jacket for the Shawnee to restrain tax sales of individually held treaty lands.","County seat"],
+ ["paola","Miami County (Wea and Miami lands)","Paola, Kansas",38.5722,-94.8791,"court","kansas",1864,"County court suits for the Wea (Yellow Beaver) and Miami (Wan-zop-e-ah) against tax sales.","County seat"],
+ ["topeka","Supreme Court of Kansas","Topeka, Kansas",39.0473,-95.6752,"court","kansas",1865,"Affirmed the county courts, holding the lands taxable (3 Kan. 299; 3 Kan. 364).","Town"],
+ ["seneca","Seneca reservations: Cattaraugus, Allegany and Buffalo Creek","Western New York",42.53,-78.95,"approx","nyindians",1840,"Lands taxed for roads and ordinary county taxes in 1840–43 and then sold for non-payment.","Approximate: general area"],
+ ["albany","New York Court of Appeals","Albany, New York",42.6526,-73.7562,"court","nyindians",1866,"Upheld the taxes and sales before review in Washington.","Town"],
+ ["oneida","Oneida reservation","Near Green Bay, Wisconsin",44.4986,-88.1832,"event","cook",1838,"Reservation kept by the Oneida from the Menominee cession (treaty of 3 Feb. 1838); timber cut here was sold to George Cook.","Approximate: town"],
+ ["milwaukee","U.S. Circuit Court, Eastern District of Wisconsin","Milwaukee, Wisconsin",43.0389,-87.9065,"court","cook",1870,"The United States sued to recover the logs; the judges divided.","Town"],
+ ["ute","Ute Reservation","Western Colorado",38.9,-107.9,"approx","mcbratney",1880,"Murder of Thomas Casey by John McBratney “within the Ute Reservation”. No closer location in the reports.","Not located: notional marker"],
+ ["denver","U.S. Circuit Court, District of Colorado","Denver, Colorado",39.7392,-104.9903,"court","mcbratney",1880,"McBratney convicted; the court divided on its jurisdiction.","Town"],
+ ["rosebud","Rosebud Agency","Great Sioux Reservation, Dakota Territory (now South Dakota)",43.2333,-100.8536,"event","crowdog",1881,"Crow Dog shot Spotted Tail on the road near the agency, 5 Aug. 1881.","Approximate: within about 2 miles"],
+ ["deadwood","First Judicial District Court, Dakota Territory","Deadwood, Dakota Territory",44.3767,-103.7296,"court","crowdog",1882,"Crow Dog convicted (March 1882) and sentenced to hang; held in the Lawrence County jail.","Town"],
+ ["omaha","Fifth Ward registry and U.S. Circuit Court, District of Nebraska","Omaha, Nebraska",41.2586,-95.9378,"court","elk",1880,"Registrar Charles Wilkins refused to register John Elk (April 1880); Elk sued in the federal court in the same city, which dismissed his petition.","Town"],
+ ["hoopa","Hoopa Valley Reservation","Humboldt Co., California",41.0507,-123.6745,"approx","kagama",1885,"Kagama (Pactah Billy) and Mahawaha (Ben) charged with killing Iyouse (Ike), June 1885.","Approximate: valley"],
+ ["sf","U.S. Circuit Court, District of California","San Francisco, California",37.7946,-122.3999,"court","kagama",1885,"Indictment under the Major Crimes Act; circuit and district judges divided.","Town"],
+ ["dancingrabbit","Treaty of Dancing Rabbit Creek","Noxubee Co., Mississippi",32.98,-88.75,"approx","choctaw",1830,"Treaty of 27 Sept. 1830 ceding the Choctaw lands in Mississippi, whose net proceeds were at issue.","Approximate"],
+ ["tuskahoma","Choctaw Nation","Tuskahoma, Indian Territory (now Oklahoma)",34.62,-95.28,"event","choctaw",1855,"Choctaw Nation in the West; its claims under the treaties of 1830 and 1855 went to the Court of Claims under an act of 1881.","Approximate: later capitol"],
+ ["claims","Court of Claims","Washington, D.C.",38.8977,-77.0365,"court","choctaw",1881,"Judgment for the Choctaw Nation for part of its claims; both sides appealed.","Town (building not located)"],
+ ["tahlequah","Cherokee Nation courts","Tahlequah, Indian Territory (now Oklahoma)",35.9154,-94.9696,"court","talton",1892,"Talton indicted by a five-member Cherokee grand jury and convicted of murder; held by High Sheriff Wash Mayes; hanged here 31 July 1896.","Town"],
+ ["ftsmith","U.S. Court, Western District of Arkansas","Fort Smith, Arkansas",35.3859,-94.3985,"court","talton",1871,"Seat of the Western District of Arkansas from 1871, with jurisdiction over Indian Territory. Talton’s habeas petition filed 15 Feb. 1893; writ discharged.","Town"],
+ ["forthall","Fort Hall Agency","Fort Hall Reservation, Idaho",43.03,-112.43,"event","racehorse",1868,"Home reservation of Race Horse and the Bannock under the 1868 Fort Bridger Treaty.","Town"],
+ ["hoback","The Hoback, Uinta County","Wyoming (now Teton/Sublette Co.)",43.28,-110.55,"approx","racehorse",1895,"Race Horse charged with killing seven elk about 1 July 1895.","Approximate"],
+ ["evanston","Uinta County district court and jail","Evanston, Wyoming",41.2683,-110.9632,"court","racehorse",1895,"Information filed in the state district court, Oct. 1895; Race Horse held by Sheriff John H. Ward.","Town"],
+ ["cheyenne","U.S. Circuit Court, District of Wyoming","Cheyenne, Wyoming",41.14,-104.8202,"court","racehorse",1895,"Judge John A. Riner granted habeas corpus, Nov. 1895; the sheriff appealed.","Town"],
+ ["vanburen","U.S. Court, Western District of Arkansas (first seat)","Van Buren, Arkansas",35.4368,-94.3483,"seat","",1851,"Original seat of the Western District of Arkansas, created 1851 with jurisdiction over Indian Territory; the court moved to Fort Smith in 1871.","Town"],
+ ["muskogee","U.S. Court for the Indian Territory","Muskogee, Creek Nation, Indian Territory",35.7479,-95.3697,"seat","stephens",1889,"Opened 1 April 1889: the first federal court sitting inside Indian Territory. Heard the citizenship appeals from Dawes Commission decisions reviewed in Stephens (district not identified).","Town"],
+ ["ftsill","Fort Sill","Kiowa-Comanche-Apache Reservation (now Oklahoma)",34.66,-98.4,"event","lonewolf",1892,"The Jerome Commission negotiated the contested allotment agreement here, dated 6 Oct. 1892.","Site (fort)"],
+ ["dccourts","Supreme Court of the District of Columbia","City Hall, Judiciary Square, Washington, D.C.",38.895,-77.0175,"court","lonewolf",1901,"Justice A. C. Bradley refused an injunction, June 1901; the Court of Appeals of D.C. affirmed, Dec. 1901.","Building (Court of Appeals not separately located)"]
+].map((r,i)=>({n:i+1,id:r[0],name:r[1],place:r[2],lat:r[3],lon:r[4],k:r[5],cases:r[6]==="*"?CASES.map(c=>c.id):(r[6]?r[6].split(","):[]),y:r[7],role:r[8],prec:r[9],until:r[10]||9999}));
+const EV=[
+ {y:1774,k:"x",t:"First Continental Congress meets at Carpenters’ Hall, Philadelphia (5 Sept.)."},
+ {y:1775,k:"x",t:"Second Continental Congress convenes at the Pennsylvania State House."},
+ {y:1776,k:"x",t:"Declaration of Independence adopted in Philadelphia."},
+ {y:1781,k:"x",t:"Articles of Confederation in force."},
+ {y:1783,k:"x",t:"Treaty of Paris (3 Sept.) sets the boundaries of the United States."},
+ {y:1785,k:"x",t:"Land Ordinance provides for surveying the western lands."},
+ {y:1787,k:"x",t:"Northwest Ordinance (13 July) creates the Northwest Territory; Article III pledges “the utmost good faith” towards the Indians."},
+ {y:1787,k:"x",t:"Constitution signed in Philadelphia (17 Sept.); Delaware, Pennsylvania and New Jersey ratify in December."},
+ {y:1788,k:"x",t:"Georgia, Connecticut, Massachusetts, Maryland and South Carolina ratify; New Hampshire, the ninth state, puts the Constitution in force (21 June); Virginia (25 June) and New York (26 July) follow."},
+ {y:1788,k:"x",t:"Northwest Territory government seated at Marietta."},
+ {y:1789,k:"x",t:"Government under the Constitution begins (4 March); North Carolina ratifies (21 Nov.)."},
+ {y:1789,k:"j",t:"Judiciary Act creates the federal district and circuit courts."},
+ {y:1790,k:"x",t:"Rhode Island ratifies (29 May), the last of the thirteen."},
+ {y:1790,k:"j",t:"The Supreme Court first meets, at the Royal Exchange in New York (1 Feb.)."},
+ {y:1791,k:"j",t:"The Supreme Court moves to Philadelphia."},
+ {y:1801,k:"j",t:"The Supreme Court first sits in Washington."},
+ {y:1820,k:"j",t:"The District of Illinois court moves from Kaskaskia to Vandalia."},
+ {y:1837,k:"j",t:"Federal court for the District of Arkansas gains jurisdiction over crimes in Indian lands (the National Archives dates this to 1844)."},
+ {y:1851,k:"j",t:"Western District of Arkansas created at Van Buren; Indian Territory assigned to it."},
+ {y:1861,k:"x",t:"Civil War begins at Fort Sumter (12 April); eleven states secede, and U.S. courts cease to sit there."},
+ {y:1861,k:"x",t:"Confederate treaties with the Cherokee, Creek, Choctaw, Chickasaw and Seminole."},
+ {y:1865,k:"x",t:"Lee surrenders at Appomattox (9 April)."},
+ {y:1866,k:"x",t:"Reconstruction treaties with the Five Tribes; Tennessee readmitted to Congress."},
+ {y:1868,k:"x",t:"Arkansas, Florida, North Carolina, South Carolina, Louisiana and Alabama readmitted."},
+ {y:1870,k:"x",t:"Virginia, Mississippi, Texas and Georgia readmitted."},
+ {y:1871,k:"j",t:"Western District of Arkansas moves to Fort Smith."},
+ {y:1883,k:"j",t:"Jurisdiction over Indian Territory divided among federal courts in Arkansas, Kansas and Texas."},
+ {y:1885,k:"j",t:"Major Crimes Act extends federal jurisdiction to listed crimes between Indians in Indian country."},
+ {y:1889,k:"j",t:"U.S. Court for the Indian Territory opens at Muskogee."},
+ {y:1891,k:"j",t:"Evarts Act creates the circuit courts of appeals."},
+ {y:1895,k:"j",t:"Courts Act creates federal courts within Indian Territory; Fort Smith’s jurisdiction there ends 1 Sept. 1896."}
+];
+const KN={cherokee:"Cherokee Nation v. Ga.",worcester:"Worcester v. Georgia",mitchel:"Mitchel v. U.S.",rogers:"U.S. v. Rogers",holliday:"U.S. v. Holliday",cook:"U.S. v. Cook",mcbratney:"U.S. v. McBratney",kagama:"U.S. v. Kagama",choctaw:"Choctaw Nation v. U.S.",stephens:"Stephens v. Cherokee N.",lonewolf:"Lone Wolf v. Hitchcock",johnson:"Johnson v. M’Intosh"};
+const SHORT={fletcher:"Yazoo grants upheld; Indian title noted",johnson:"Discovery: occupancy, not fee",cherokee:"“Domestic dependent nations”",worcester:"State law void in the Cherokee Nation",mitchel:"Florida titles from Indian sellers confirmed",rogers:"Adopted white man not an “Indian”",holliday:"Federal liquor power off reservation",kansas:"No state tax on treaty lands",nyindians:"No state tax on Seneca lands",cook:"Reservation timber belongs to the U.S.",mcbratney:"State jurisdiction over non-Indian crime",crowdog:"No federal jurisdiction; Major Crimes Act follows",elk:"Tribal birth confers no citizenship",kagama:"Major Crimes Act upheld",choctaw:"Treaties read as the tribe understood them",talton:"Tribal courts outside the Fifth Amendment",racehorse:"Treaty hunting right ended by statehood",stephens:"Dawes Commission rolls upheld",lonewolf:"Congress may abrogate treaties"};
+CASES.forEach((c,i)=>{c.L=String.fromCharCode(65+i);c.short=SHORT[c.id]});
+const KEY=[[1774,"First Continental Congress, Philadelphia"],[1776,"Declaration of Independence"],[1783,"Treaty of Paris sets U.S. boundaries"],[1787,"Northwest Ordinance; Constitution signed"],[1788,"Constitution in force (ninth ratification)"],[1789,"Judiciary Act creates the federal courts"],[1790,"Supreme Court first sits, New York"],[1801,"Supreme Court moves to Washington"],[1803,"Louisiana Purchase"],[1830,"Indian Removal Act"],[1848,"Mexican Cession"],[1851,"W.D. Arkansas given Indian Territory"],[1861,"Civil War begins; U.S. courts suspended in seceded states"],[1865,"War ends; Reconstruction begins"],[1885,"Major Crimes Act"],[1887,"General Allotment (Dawes) Act"],[1889,"U.S. court opens in Indian Territory"],[1891,"Circuit courts of appeals created"]];
+const ERA=[[1774,1782,"Revolution: the Continental Congress and independence"],[1783,1786,"Confederation: the Treaty of Paris boundaries and western cessions"],[1787,1790,"Northwest Ordinance, ratification and the first federal courts"],[1791,1820,"Federal courts follow statehood west"],[1821,1838,"The Marshall trilogy and removal"],[1839,1860,"Indian Territory under the Arkansas court; expansion to the Pacific"],[1861,1865,"Civil War: U.S. courts suspended in the seceded states"],[1866,1870,"Reconstruction; the state tax cases"],[1871,1888,"Reservations, territorial courts and federal criminal jurisdiction"],[1889,1903,"Allotment, the Dawes Commission and plenary power"]];
+const eraOf=y=>(ERA.find(e=>y>=e[0]&&y<=e[1])||ERA[ERA.length-1])[2];
+const BANDS=[[1775,1783,"Revolution","var(--gold)",1775],[1787,1790,"Ratification","var(--gold)",1790],[1861,1865,"Civil War","#9b2c2c",1861]];
+const RATIFIED={Delaware:17871207,Pennsylvania:17871212,"New Jersey":17871218,Georgia:17880102,Connecticut:17880109,Massachusetts:17880206,Maryland:17880428,"South Carolina":17880523,"New Hampshire":17880621,Virginia:17880625,"New York":17880726,"North Carolina":17891121,"Rhode Island":17900529};
+const READMIT={Tennessee:1866,Arkansas:1868,Florida:1868,"North Carolina":1868,"South Carolina":1868,Louisiana:1868,Alabama:1868,Virginia:1870,Mississippi:1870,Texas:1870,Georgia:1870};
+function itLabel(y){if(y<1837)return"Indian Territory: no federal court";if(y<1851)return"Indian Territory: attached to D. Ark.";if(y<1871)return"Indian Territory: W.D. Ark. (Van Buren)";if(y<1883)return"Indian Territory: W.D. Ark. (Fort Smith)";if(y<1889)return"Indian Territory: W.D. Ark., D. Kan., N.D. Tex.";return"Indian Territory: U.S. court at Muskogee"}
+const byId=Object.fromEntries(S.map(s=>[s.id,s])),caseById=Object.fromEntries(CASES.map(c=>[c.id,c]));
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LBL={scotus:"Washington",scotusny:"New York",scotusph:"Philadelphia",philadelphia:"Philadelphia",newyork:"New York",marietta:"Marietta",boston:"Boston",yazoo:"Yazoo tract",louisvillega:"Louisville, Ga.",vandalia:"Vandalia",newechota:"New Echota",lawrenceville:"Lawrenceville",gainesville:"Gainesville",milledgeville:"Milledgeville",forbes:"Forbes Purchase",tallahassee:"Tallahassee",ftgibson:"Fort Gibson",littlerock:"Little Rock",isabella:"Isabella Co.",gratiot:"Gratiot Co.",detroit:"Detroit",olathe:"Olathe",paola:"Paola",topeka:"Topeka",seneca:"Seneca reservations",albany:"Albany",oneida:"Oneida",milwaukee:"Milwaukee",ute:"Ute Reservation",denver:"Denver",rosebud:"Rosebud",deadwood:"Deadwood",omaha:"Omaha",hoopa:"Hoopa Valley",sf:"San Francisco",dancingrabbit:"Dancing Rabbit Creek",tuskahoma:"Choctaw Nation",claims:"Court of Claims",tahlequah:"Tahlequah",ftsmith:"Fort Smith",forthall:"Fort Hall",hoback:"Hoback",evanston:"Evanston",cheyenne:"Cheyenne",ftsill:"Fort Sill",kaskaskia:"Kaskaskia",vincennes:"Vincennes",mtcarmel:"Mt Carmel",carbondale:"Carbondale",talkingrock:"Talking Rock",dccourts:"D.C. courts",vanburen:"Van Buren",muskogee:"Muskogee"};
+const SIDE={scotus:1,scotusny:1,scotusph:-1,philadelphia:-1,newyork:-1,marietta:1,boston:1,yazoo:-1,louisvillega:1,lawrenceville:1,milledgeville:1,gainesville:1,vincennes:1,mtcarmel:-1,newechota:-1,talkingrock:1,forbes:1,tallahassee:1,ftgibson:-1,littlerock:1,isabella:-1,gratiot:-1,detroit:1,olathe:-1,paola:-1,topeka:-1,seneca:1,albany:1,oneida:1,milwaukee:1,tahlequah:1,ftsmith:1,denver:1,cheyenne:1,omaha:1,deadwood:-1,rosebud:1,hoopa:1,sf:1,dancingrabbit:1,tuskahoma:1,forthall:-1,hoback:1,evanston:-1,ftsill:1,vandalia:-1,kaskaskia:-1,carbondale:1,ute:-1,dccourts:-1,claims:-1,vanburen:1,muskogee:-1};
+const DY={talkingrock:-9,vanburen:-9,muskogee:-9,scotusph:-10,philadelphia:12,newyork:12,gratiot:10,paola:10};
+const MIN={kaskaskia:3,vincennes:2.2,mtcarmel:3,carbondale:2.4,talkingrock:2.4,gainesville:1.8,lawrenceville:1.8,ftgibson:2.6,tahlequah:2.4,ftsmith:1.8,dccourts:8,claims:8,evanston:1.5,hoback:1.6,forthall:1.4,rosebud:1.4,cheyenne:1.4,vanburen:3,muskogee:2.6,olathe:2.2,paola:2.6,gratiot:2.2,isabella:2.2,louisvillega:1.8,philadelphia:1.6,newyork:1.6,scotusph:2.4,tuskahoma:2.2,dancingrabbit:1.6,albany:1.4};
+const HIDE={dccourts:"lonewolf",claims:"choctaw"};
+const BEND={fletcher:.3,johnson:.22,cherokee:.14,worcester:-.14,mitchel:-.12,rogers:.2,holliday:-.18,kansas:.06,nyindians:.18,cook:-.14,mcbratney:.1,crowdog:-.16,elk:.04,kagama:.2,choctaw:.16,talton:.1,racehorse:-.08,stephens:-.02,lonewolf:-.1};
+const plate=document.getElementById('plate'),slider=document.getElementById('slider');
+let B,H,view,sel=null,year=+slider.value,prevYear=year,timer=null;const on={T:true,L:true,F:true,C:true};
+const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+const z=()=>B.W/view.w;
+const rad=Math.PI/180,p1=29.5*rad,p2=45.5*rad,la0=37.5*rad,lo0=-96*rad,nn=(Math.sin(p1)+Math.sin(p2))/2,CC=Math.cos(p1)**2+2*nn*Math.sin(p1),R0=Math.sqrt(CC-2*nn*Math.sin(la0))/nn;
+const P=(lon,lat)=>{const r=Math.sqrt(CC-2*nn*Math.sin(lat*rad))/nn,t=nn*(lon*rad-lo0);return[(r*Math.sin(t)-B.X0)*B.S,(B.Y1-(R0-r*Math.cos(t)))*B.S]};
+function target(c){return c.id==="lonewolf"?byId.dccourts:c.id==="choctaw"?byId.claims:byId.scotus}
+function mid(c){const a=byId[c.from],b=target(c),dx=b.x-a.x,dy=b.py-a.py,k=BEND[c.id]||.1;const mx=(a.x+b.x)/2-dy*k,my=(a.py+b.py)/2+dx*k;return[(a.x+2*mx+b.x)/4,(a.py+2*my+b.py)/4]}
+function routeD(c){const a=byId[c.from],b=target(c),dx=b.x-a.x,dy=b.py-a.py,k=BEND[c.id]||.1;const mx=(a.x+b.x)/2-dy*k,my=(a.py+b.py)/2+dx*k;return `M${a.x.toFixed(1)},${a.py.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${b.x.toFixed(1)},${b.py.toFixed(1)}`}
+const live=s=>s.y<=year&&year<=s.until;
+function vis(s){if(!live(s))return false;if(HIDE[s.id]&&z()<5&&sel!==HIDE[s.id])return false;if(s.k==='scotus'||s.k==='seat'||s.k==='ctx')return true;return s.cases.some(id=>on[caseById[id].cat])}
+const lit=s=>!sel||s.cases.includes(sel);
+function drawBoundaries(){
+  const pre=year<1783,dt=pre?17830903:year*10000+701,grow=year>prevYear;
+  H.els.forEach((el,i)=>{const v=H.vers[i];let a=v.s<=dt&&dt<=v.e;if(pre&&v.t!=='s')a=false;
+    const was=el.style.display==='block';el.style.display=a?'block':'none';if(!a)return;
+    el.classList.toggle('new',!!(!pre&&!was&&grow&&year-prevYear<3&&(v.t==='s'||v.t==='t')&&v.v===1));
+    el.classList.toggle('col',pre);
+    el.classList.toggle('nwt',v.n==='Northwest Territory');
+    el.classList.toggle('unrat',!!(v.t==='s'&&year>=1788&&year<=1790&&RATIFIED[v.n]&&RATIFIED[v.n]>dt));
+    el.classList.toggle('csa',!!(v.t==='s'&&year>=1861&&year<=1864&&READMIT[v.n]));
+    el.classList.toggle('recon',!!(v.t==='s'&&year>=1865&&READMIT[v.n]&&year<READMIT[v.n]))});
+  const zz=z(),inv=1/zz;let L='';
+  for(const v of H.vers){if(!(v.s<=dt&&dt<=v.e))continue;if(pre&&v.t!=='s')continue;
+    const isIT=v.n==='Indian Territory',isNW=v.n==='Northwest Territory';
+    if(v.t==='s'&&zz<2.4)continue;
+    if(v.a<9000&&zz<3&&!isIT)continue;
+    const txt=isIT?itLabel(year):isNW?'Northwest Territory (Ordinance of 1787)':(v.t==='s'?v.n:v.f);
+    L+=`<text class="tl${isIT||isNW?' it':''}" x="${v.c[0]}" y="${(v.c[1]+(isIT?22*inv:0)).toFixed(1)}" font-size="${(isIT||isNW?12:11)*inv}" stroke-width="${3*inv}">${esc(txt)}</text>`}
+  if(pre&&zz<2.4)L+=`<text class="tl it" x="${P(-77.5,36.2)[0].toFixed(0)}" y="${P(-77.5,36.2)[1].toFixed(0)}" font-size="${12*inv}" stroke-width="${3*inv}">Thirteen colonies / states (1783 lines)</text>`;
+  document.getElementById('hl').innerHTML=L;
+}
+function mark(s,col,r,inv,f,cl,nw){let g;
+  if(s.k==="scotus")g=`<path d="M0,-13 L3.5,-4.4 12.4,-4 5.6,1.7 7.6,10.5 0,5.6 -7.6,10.5 -5.6,1.7 -12.4,-4 -3.5,-4.4Z" fill="var(--ink)"/><text class="num" y="1" style="fill:var(--bg)">${s.n}</text>`;
+  else if(s.k==="ctx")g=`<path d="M0,-10 L10,0 L0,10 L-10,0Z" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.4"/><text class="num h">${s.n}</text>`;
+  else if(s.k==="seat")g=`<rect x="-7.5" y="-7.5" width="15" height="15" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.2"/><text class="num h">${s.n}</text>`;
+  else if(s.k==="court")g=`<rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}" fill="${col}"/><text class="num">${s.n}</text>`;
+  else if(s.k==="approx")g=`<circle r="${r}" fill="var(--off)" stroke="${col}" stroke-width="2.2" stroke-dasharray="4 2.5"/><text class="num h">${s.n}</text>`;
+  else g=`<circle r="${r}" fill="${col}"/><text class="num">${s.n}</text>`;
+  return `<g class="mk${cl}${nw}" tabindex="0" role="button" aria-label="${esc(s.n+'. '+s.name)}" data-n="${s.n}" transform="translate(${s.x.toFixed(1)},${s.py.toFixed(1)}) scale(${inv*f})"><circle class="ring" r="${r+5}"/>${g}</g>`}
+function render(){
+  const zz=z(),inv=1/zz,f=Math.min(1,.55+.45*Math.sqrt(zz)/1.4);
+  drawBoundaries();
+  document.getElementById('routes').innerHTML=CASES.filter(c=>on[c.cat]&&c.y<=year).map(c=>{const d=routeD(c),cl=(sel&&sel!==c.id)?' dim':'',nw=(c.y===year&&year>prevYear)?' new':'';
+    return `<path class="route${c.type==='orig'?' orig':''}${cl}${nw}" d="${d}" stroke="var(--${c.cat})"/><path class="route hit" d="${d}" data-case="${c.id}"><title>${esc(c.name)} (${c.y})</title></path>`}).join('')+CASES.filter(c=>on[c.cat]&&c.y<=year).map(c=>{const p=mid(c),cl=(sel&&sel!==c.id)?' dim':'';return `<g class="${cl}" transform="translate(${p[0].toFixed(1)},${p[1].toFixed(1)}) scale(${inv*f})" data-case="${c.id}" style="cursor:pointer"><circle r="8" fill="var(--${c.cat})" stroke="var(--off)" stroke-width="2"/><text class="rbadge">${c.L}</text><title>${esc(c.L+'. '+c.name+' ('+c.y+')')}</title></g>`}).join('');
+  let L='',M='';
+  for(const s of S.filter(vis).sort((a,b)=>lit(a)-lit(b))){
+    const show=(MIN[s.id]||0)<=zz||(sel&&s.cases.includes(sel)&&zz>=1.3);
+    const col=s.cases.length&&s.k!=='scotus'?`var(--${caseById[s.cases[0]].cat})`:"var(--ink)",cl=lit(s)||s.k==='seat'||s.k==='ctx'?'':' dim',nw=(s.y===year&&year>prevYear)?' new':'';
+    M+=mark(s,col,8.5,inv,f,cl,nw);
+    if(show&&LBL[s.id]){const sd=SIDE[s.id]||1;L+=`<text class="lbl${cl}" transform="translate(${s.x.toFixed(1)},${s.py.toFixed(1)}) scale(${inv*f})" x="${sd*14}" y="${DY[s.id]||4.5}" text-anchor="${sd>0?'start':'end'}">${esc(LBL[s.id])}</text>`}
+  }
+  document.getElementById('labels').innerHTML=L;document.getElementById('marks').innerHTML=M;
+}
+const KIND={j:'courts',c:'case',s:'statehood',t:'territory',x:'context'};
+function panel(){
+  const er=eraOf(year);document.getElementById('distT').textContent=year<1783?'Before the Treaty of Paris':`Share of U.S. land, ${year}`;
+  document.getElementById('era').innerHTML=`<b>${year}</b>${esc(er)}`;
+  const bar=document.getElementById('bar'),bk=document.getElementById('barkey'),note=document.getElementById('barnote');
+  if(year<1783){bar.style.display='none';bk.innerHTML='';note.textContent='Boundary data begin in 1783; the thirteen states are shown in their 1783 lines.'}
+  else{bar.style.display='flex';note.textContent='Lower 48, 1 July. States: federal district courts.';
+    const st=H.stats[year],tot=st.s+st.t+st.u||1,pc=v=>Math.round(100*v/tot);
+    const bars=bar.querySelectorAll('i');[st.s,st.t,st.u].forEach((v,i)=>bars[i].style.width=(100*v/tot)+'%');
+    bk.innerHTML=`<i style="background:var(--state)"></i><span>States (${st.ns})</span><b>${pc(st.s)}%</b><i style="background:var(--terr)"></i><span>Organised territories (${st.nt})</span><b>${pc(st.t)}%</b><i style="background:repeating-linear-gradient(45deg,var(--bline) 0 1px,var(--unorg) 1px 4px)"></i><span>Unorganised</span><b>${pc(st.u)}%</b>`}
+  document.getElementById('ckey').innerHTML='<div class="h"><span style="cursor:default">Cases: letters mark routes to the Supreme Court</span><button id="keyoff" aria-label="Hide case key">Hide</button></div>'+CASES.filter(c=>on[c.cat]).map(c=>`<span class="${c.y>year?'f':''}${c.y===year?' cur':''}" data-case="${c.id}" title="${esc(c.name+' ('+c.y+'): '+c.short)}"><em style="background:var(--${c.cat})">${c.L}</em><u>${c.y}</u><i>${esc(KN[c.id]||c.name)}</i></span>`).join('');
+}
+function setYear(y){prevYear=year;year=Math.max(Y0,Math.min(Y1,y));slider.value=year;tip.style.display='none';render();panel()}
+function setView(v){const ar=B.H/B.W;let w=Math.min(B.W,Math.max(B.W/24,v.w)),h=w*ar;let x=Math.min(Math.max(0,v.x),B.W-w),y=Math.min(Math.max(0,v.y),B.H-h);view={x,y,w,h};svg.setAttribute('viewBox',`${x} ${y} ${w} ${h}`);tip.style.display='none';prevYear=year;render()}
+function fit(ids,pad=.35){const pts=ids.map(i=>byId[i]);let x0=Math.min(...pts.map(p=>p.x)),x1=Math.max(...pts.map(p=>p.x)),y0=Math.min(...pts.map(p=>p.py)),y1=Math.max(...pts.map(p=>p.py));let w=Math.max(x1-x0,40),h=Math.max(y1-y0,40);w=Math.max(w,h*B.W/B.H)*(1+2*pad);setView({x:(x0+x1)/2-w/2,y:(y0+y1)/2-w*B.H/B.W/2,w})}
+const VIEWS={all:()=>setView({x:0,y:0,w:B.W}),east:()=>fit(['vandalia','kaskaskia','vincennes','carbondale','newechota','lawrenceville','milledgeville','gainesville','tallahassee','boston','detroit'],.06),it:()=>fit(['ftsill','ftsmith','tahlequah','littlerock','omaha','rosebud','deadwood','denver','topeka'],.08),west:()=>fit(['sf','hoopa','forthall','hoback','evanston','cheyenne','ute'],.08)};
+function zoomAt(fx,fy,k){const nw=view.w/k;setView({x:view.x+(view.w-nw)*fx,y:view.y+(view.h-nw*B.H/B.W)*fy,w:nw})}
+const tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','dialog');plate.appendChild(tip);
+function caseLinks(s){return s.cases.map(id=>`<i>${esc(caseById[id].name)}</i>`).join('; ')}
+function kindText(s){return s.k==='scotus'?(s.id==='scotus'?'All cases':'Supreme Court seat'):s.k==='ctx'?'Context':s.k==='seat'&&!s.cases.length?'Court seat':caseLinks(s)}
+function show(n){const s=S[n-1],g=plate.querySelector(`.mk[data-n="${n}"]`);if(!g)return;
+  tip.innerHTML=`<button class="x" aria-label="Close">×</button><b>${s.n}. ${esc(s.name)}</b>${esc(s.place)}<div style="margin-top:6px">${esc(s.role)}</div><div class="meta">${kindText(s)} · ${s.until<9999?s.y+'–'+s.until:'from '+s.y} · ${s.lat.toFixed(4)}, ${s.lon.toFixed(4)} · ${esc(s.prec)}</div>`;
+  tip.style.display='block';const pr=plate.getBoundingClientRect(),gr=g.getBoundingClientRect();let x=gr.right-pr.left+8,y=gr.top-pr.top;if(x+tip.offsetWidth>pr.width-8)x=Math.max(8,gr.left-pr.left-tip.offsetWidth-8);if(y+tip.offsetHeight>pr.height-8)y=Math.max(8,pr.height-tip.offsetHeight-8);
+  tip.style.left=x+'px';tip.style.top=y+'px';tip.querySelector('.x').onclick=()=>tip.style.display='none'}
+function showCase(id){const c=caseById[id];tip.innerHTML=`<button class="x" aria-label="Close">×</button><b>${c.L}. <i>${esc(c.name)}</i></b>${esc(c.cite)}<div style="margin-top:6px">${esc(c.hold)}</div><div class="meta">${esc(c.via)}</div>`;tip.style.display='block';tip.style.left='12px';tip.style.top='12px';tip.querySelector('.x').onclick=()=>tip.style.display='none'}
+function stop(){clearInterval(timer);timer=null;const b=document.getElementById('play');b.textContent='▶ Play';b.setAttribute('aria-label','Play')}
+function play(){if(timer){stop();return}if(year>=Y1)setYear(Y0);const b=document.getElementById('play');b.textContent='❚❚ Pause';b.setAttribute('aria-label','Pause');
+  timer=setInterval(()=>{if(year>=Y1){stop();return}setYear(year+1)},+document.getElementById('speed').value)}
+function select(id,move=true){sel=sel===id&&move?null:id;document.querySelectorAll('.case').forEach(x=>x.classList.toggle('on',x.dataset.case===sel));
+  if(sel){const c=caseById[sel];if(!on[c.cat]){on[c.cat]=true;document.querySelector(`[data-cat="${c.cat}"]`).setAttribute('aria-pressed',true)}
+    if(move){stop();setYear(c.y);const ids=S.filter(s=>s.cases.includes(sel)&&s.k!=='scotus'&&!HIDE[s.id]).map(s=>s.id);if(ids.length<3||['lonewolf','choctaw','johnson','worcester','cherokee','fletcher','mitchel'].includes(sel))ids.push('scotus');document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',false));fit(ids,ids.length>2?.15:.6);plate.scrollIntoView({behavior:'smooth',block:'center'})}}
+  prevYear=year;render()}
+async function load(name,label){const r=await fetch(name);if(!r.ok)throw new Error(name+' '+r.status);const rd=r.body.getReader();let got=0,chunks=[];
+  for(;;){const{done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;document.getElementById('loading').textContent=`Loading ${label}… ${Math.round(got/1024)} KB`}
+  return JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()))}
+const pat=(id,rot,fill,stroke,w,dot)=>`<pattern id="${id}" width="6" height="6" patternUnits="userSpaceOnUse"${rot?` patternTransform="rotate(${rot})"`:''}><rect width="6" height="6" fill="${fill}"/>${dot?`<circle cx="3" cy="3" r="1.1" fill="${stroke}"/>`:`<line x1="0" y1="0" x2="0" y2="6" stroke="${stroke}" stroke-width="${w}"/>`}</pattern>`;
+(async()=>{
+  try{B=await load('base.json','base map');H=await load('hist.json','historical boundaries')}catch(err){document.getElementById('loading').textContent='Could not load the map data.';return}
+  S.forEach(s=>{const p=P(s.lon,s.lat);s.x=p[0];s.py=p[1]});
+  view={x:0,y:0,w:B.W,h:B.H};
+  svg.setAttribute('viewBox',`0 0 ${B.W} ${B.H}`);svg.setAttribute('role','img');svg.setAttribute('aria-label','Animated map of United States states, territories and federal Indian law cases, 1774 to 1903');
+  svg.innerHTML=`<defs>${pat('hatch',45,'var(--unorg)','var(--bline)',1.1)}${pat('hatch2',-45,'var(--foreign)','var(--line)',1)}${pat('unrat',45,'var(--state)','var(--gold)',2.2)}${pat('csa',-45,'var(--state)','#9b2c2c',2.2)}${pat('recon',0,'var(--state)','#9b2c2c',0,true)}</defs>
+  <path class="land" d="${B.nation}"/><g id="hv">${H.vers.map(v=>`<path class="hv ${v.t}" d="${v.d}"><title>${esc(v.f)} (${String(v.s).slice(0,4)}–${String(v.e).slice(0,4)})</title></path>`).join('')}</g>
+  <path class="r3" d="${B.rivers.r3}"/><path class="r2" d="${B.rivers.r2}"/><path class="r1" d="${B.rivers.r1}"/><g id="hl"></g><g id="routes"></g><g id="labels"></g><g id="marks"></g>`;
+  plate.prepend(svg);H.els=[...svg.querySelectorAll('#hv path')];
+  document.getElementById('loading').remove();
+  render();panel();
+})();
+document.getElementById('play').onclick=play;
+plate.addEventListener('click',e=>{if(e.target.id==='keyoff'){e.stopPropagation();plate.classList.add('nokey')}if(e.target.id==='keyon'){e.stopPropagation();plate.classList.remove('nokey')}},true);
+document.getElementById('back').onclick=()=>{stop();setYear(year-1)};document.getElementById('fwd').onclick=()=>{stop();setYear(year+1)};
+slider.addEventListener('input',()=>{if(!B)return;stop();setYear(+slider.value)});
+document.getElementById('speed').addEventListener('change',()=>{if(timer){stop();play()}});
+document.addEventListener('keydown',e=>{if(!B||(e.target!==document.body&&e.target.closest('input,select,button,[tabindex]')))return;if(e.key===' '){e.preventDefault();play()}if(e.key==='ArrowRight'){stop();setYear(year+1)}if(e.key==='ArrowLeft'){stop();setYear(year-1)}});
+const pos=y=>(100*(y-Y0)/(Y1-Y0)).toFixed(2)+'%';
+document.getElementById('bands').innerHTML=BANDS.map(([a,b,t,c,l])=>`<span style="left:${pos(a)};width:calc(${pos(b)} - ${pos(a)});background:${c}"></span><b style="left:${pos(l)};transform:none">${t}</b>`).join('');
+document.getElementById('ticks').innerHTML=CASES.map(c=>`<button style="left:${pos(c.y)};background:var(--${c.cat})" title="${esc(c.name)} (${c.y})" aria-label="Jump to ${esc(c.name)}, ${c.y}" data-case="${c.id}"></button>`).join('');
+document.getElementById('ticks').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&B){stop();setYear(caseById[b.dataset.case].y)}});
+document.getElementById('zin').onclick=()=>B&&zoomAt(.5,.5,1.6);document.getElementById('zout').onclick=()=>B&&zoomAt(.5,.5,1/1.6);
+plate.addEventListener('wheel',e=>{if(!B)return;e.preventDefault();const r=svg.getBoundingClientRect();zoomAt((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,e.deltaY<0?1.25:.8)},{passive:false});
+let drag=null;
+svg.addEventListener('pointerdown',e=>{if(e.target.closest('.mk,.hit'))return;drag={x:e.clientX,y:e.clientY,v:{...view},moved:false};svg.setPointerCapture(e.pointerId);svg.classList.add('drag')});
+svg.addEventListener('pointermove',e=>{if(!drag)return;const r=svg.getBoundingClientRect(),dx=(e.clientX-drag.x)*view.w/r.width,dy=(e.clientY-drag.y)*view.h/r.height;if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>3)drag.moved=true;setView({x:drag.v.x-dx,y:drag.v.y-dy,w:drag.v.w})});
+svg.addEventListener('pointerup',()=>{svg.classList.remove('drag');setTimeout(()=>drag=null,0)});
+plate.addEventListener('click',e=>{if(drag&&drag.moved)return;const g=e.target.closest('.mk');if(g){show(+g.dataset.n);return}const h=e.target.closest('.hit,[data-case]');if(h){select(h.dataset.case,false);showCase(h.dataset.case);return}if(!e.target.closest('.tip,.zoom'))tip.style.display='none'});
+plate.addEventListener('keydown',e=>{const g=e.target.closest('.mk');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();show(+g.dataset.n)}if(e.key==='Escape')tip.style.display='none'});
+document.getElementById('ctl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!B)return;
+  if(b.dataset.view){document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));VIEWS[b.dataset.view]()}
+  if(b.dataset.cat){on[b.dataset.cat]=!on[b.dataset.cat];b.setAttribute('aria-pressed',on[b.dataset.cat]);prevYear=year;render();panel()}});
+const groups=document.getElementById('groups');
+groups.innerHTML=Object.entries(CAT).map(([k,t])=>`<div class="grp" style="color:var(--${k})"><h3>${esc(t)}</h3>${CASES.filter(c=>c.cat===k).map(c=>`<div class="case" tabindex="0" data-case="${c.id}"><h4><span style="display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--${c.cat});color:#fff;font:700 11px 'IBM Plex Sans',sans-serif;margin-right:6px;vertical-align:2px">${c.L}</span><i>${esc(c.name)}</i></h4><div class="cite">${esc(c.cite)}</div><p>${esc(c.hold)}</p><div class="via"><b>Route:</b> ${esc(c.via)}</div><div class="via"><b>Places:</b> ${S.filter(s=>s.k!=='scotus'&&s.cases.includes(c.id)).map(s=>s.n+' '+esc(LBL[s.id]||s.name)).join(', ')}</div></div>`).join('')}</div>`).join('');
+groups.addEventListener('click',e=>{const c=e.target.closest('.case');if(c&&B)select(c.dataset.case)});
+groups.addEventListener('keydown',e=>{const c=e.target.closest('.case');if(c&&B&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(c.dataset.case)}});
+
+}
+</script>
+</body>
+</html>
