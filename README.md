@@ -2,7 +2,7 @@ The Reach of Federal Indian Law, 1774–1903
 
 An animated, interactive map of the Supreme Court’s federal Indian law decisions from Fletcher v. Peck (1810) to Lone Wolf v. Hitchcock (1903), set against the territorial growth of the United States and of its court system from the First Continental Congress (1774) onward.
 
-Live map: https://YOUR-USERNAME.github.io/fil-map/
+Live map: https://p5695jjcb9-hash.github.io/fil-map/
 
 What the map shows
 The spread of federal courts. Historical state and territory boundaries are redrawn year by year. States (each with a federal district court), organised territories (with territorial courts that heard federal cases) and unorganised land with no court of its own are shaded differently. A panel on the map gives each category’s share of U.S. land in the lower 48 for the year shown.
