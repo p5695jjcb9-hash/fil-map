@@ -54,21 +54,7 @@ index.html	The map page: layout, case and place data, and all code
 base.json	Modern land outline and rivers, projected (Albers equal-area)
 hist.json	Dated historical state and territory boundaries, 1783–1903, with yearly land-share figures
 
-The page loads its two data files by relative path, so keep all three files together. Because browsers block those loads from a file opened directly on your own computer, run a local web server to view it offline:
 
-python3 -m http.server
-
-then open http://localhost:8000.
-
-Embedding
-
-To embed the map in another site (for example a WordPress Custom HTML block):
-
-html
-<iframe src="https://YOUR-USERNAME.github.io/fil-map/"
-        title="The Reach of Federal Indian Law, 1774–1903"
-        style="width:100%;height:900px;border:0"
-        loading="lazy"></iframe>
 Licence
 
 The historical boundary data in hist.json derive from the Newberry Library’s Atlas of Historical County Boundaries and are shared under the same licence, CC BY-NC-SA. Any reuse must credit the Newberry Library, be non-commercial, and be shared on the same terms.
